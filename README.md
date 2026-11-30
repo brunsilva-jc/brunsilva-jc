@@ -49,7 +49,7 @@ CI/CD · Coolify
 ## 🌎 Languages
 
 - **Portuguese** — native
-- **English** — Advanced reading & writing (EF SET C2, 79/100); conversational speaking, actively improving through courses and practice
+- **English** — Advanced reading & listening (EF SET C2, 79/100); conversational speaking, actively improving through courses and practice
 
 ## 📫 Contact
 
